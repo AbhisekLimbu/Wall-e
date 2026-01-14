@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.lst
+
+# IDE specific files
+.settings/
+.project
+.cproject
+.mxproject
+
+# OS generated files
+.DS_Store
+Thumbs.db
